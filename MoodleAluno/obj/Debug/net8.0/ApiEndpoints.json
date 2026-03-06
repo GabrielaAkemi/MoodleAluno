@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "MoodleAluno.Controllers.EstudanteController",
+    "Method": "Post",
+    "RelativePath": "api/Estudante",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "estudante",
+        "Type": "MoodleAluno.Entities.Estudante",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MoodleAluno.Controllers.EstudanteController",
+    "Method": "Get",
+    "RelativePath": "api/Estudante",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

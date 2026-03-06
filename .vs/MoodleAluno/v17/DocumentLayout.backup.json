@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|c:\\users\\lia\\desktop\\moodlealuno\\moodlealuno\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|solutionrelative:moodlealuno\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|c:\\users\\lia\\desktop\\moodlealuno\\moodlealuno\\controller\\estudantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|solutionrelative:moodlealuno\\controller\\estudantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|c:\\users\\lia\\desktop\\moodlealuno\\moodlealuno\\services\\estudanteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|solutionrelative:moodlealuno\\services\\estudanteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|c:\\users\\lia\\desktop\\moodlealuno\\moodlealuno\\entities\\estudante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|solutionrelative:moodlealuno\\entities\\estudante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|c:\\users\\lia\\desktop\\moodlealuno\\moodlealuno\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|solutionrelative:moodlealuno\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|c:\\users\\lia\\desktop\\moodlealuno\\moodlealuno\\repositories\\estudantememoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|solutionrelative:moodlealuno\\repositories\\estudantememoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|c:\\users\\lia\\desktop\\moodlealuno\\moodlealuno\\interfaces\\iestudanterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|solutionrelative:moodlealuno\\interfaces\\iestudanterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|c:\\users\\lia\\desktop\\moodlealuno\\moodlealuno\\moodlealuno.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{133038FA-9B31-428E-9287-AAEFFDE18239}|MoodleAluno\\MoodleAluno.csproj|solutionrelative:moodlealuno\\moodlealuno.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MoodleAluno.csproj",
+              "DocumentMoniker": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\MoodleAluno.csproj",
+              "RelativeDocumentMoniker": "MoodleAluno\\MoodleAluno.csproj",
+              "ToolTip": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\MoodleAluno.csproj",
+              "RelativeToolTip": "MoodleAluno\\MoodleAluno.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-04T16:21:34.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Estudante.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Entities\\Estudante.cs",
+              "RelativeDocumentMoniker": "MoodleAluno\\Entities\\Estudante.cs",
+              "ToolTip": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Entities\\Estudante.cs",
+              "RelativeToolTip": "MoodleAluno\\Entities\\Estudante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:22:57.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EstudanteService.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Services\\EstudanteService.cs",
+              "RelativeDocumentMoniker": "MoodleAluno\\Services\\EstudanteService.cs",
+              "ToolTip": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Services\\EstudanteService.cs",
+              "RelativeToolTip": "MoodleAluno\\Services\\EstudanteService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:28:19.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EstudanteController.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Controller\\EstudanteController.cs",
+              "RelativeDocumentMoniker": "MoodleAluno\\Controller\\EstudanteController.cs",
+              "ToolTip": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Controller\\EstudanteController.cs",
+              "RelativeToolTip": "MoodleAluno\\Controller\\EstudanteController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:36:42.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Program.cs",
+              "RelativeDocumentMoniker": "MoodleAluno\\Program.cs",
+              "ToolTip": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Program.cs",
+              "RelativeToolTip": "MoodleAluno\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:38:50.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEstudanteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Interfaces\\IEstudanteRepository.cs",
+              "RelativeDocumentMoniker": "MoodleAluno\\Interfaces\\IEstudanteRepository.cs",
+              "ToolTip": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Interfaces\\IEstudanteRepository.cs",
+              "RelativeToolTip": "MoodleAluno\\Interfaces\\IEstudanteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:25:55.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EstudanteMemoriaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Repositories\\EstudanteMemoriaRepository.cs",
+              "RelativeDocumentMoniker": "MoodleAluno\\Repositories\\EstudanteMemoriaRepository.cs",
+              "ToolTip": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Repositories\\EstudanteMemoriaRepository.cs",
+              "RelativeToolTip": "MoodleAluno\\Repositories\\EstudanteMemoriaRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:34:09.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MoodleAluno\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\LIA\\Desktop\\MoodleAluno\\MoodleAluno\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MoodleAluno\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-06T22:32:57.156Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
